@@ -1,0 +1,83 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 d/home/amlan/eYRC_26-27_Logic-Quest/Task_2/t2a_spi/simulation/modelsim
+vhard_block
+Z1 !s110 1796476677
+!i10b 1
+!s100 NLSkNoSb9K>ll6ijR7^H=0
+Z2 !s11b Dg1SIo80bB@j0V0VzS_@n1
+IOPHg^Lj:QoNme[X5^Q>de3
+Z3 VDg1SIo80bB@j0V0VzS_@n1
+R0
+Z4 w1796471472
+Z5 8t2a_spi.vo
+Z6 Ft2a_spi.vo
+!i122 0
+L0 6292 34
+Z7 OV;L;2020.1;71
+r1
+!s85 0
+31
+Z8 !s108 1796476677.000000
+Z9 !s107 t2a_spi.vo|
+Z10 !s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+.|t2a_spi.vo|
+!i113 1
+Z11 o-vlog01compat -work work
+Z12 !s92 -vlog01compat -work work +incdir+.
+Z13 tCvgOpt 0
+vt2a_spi
+R1
+!i10b 1
+!s100 Ufe1Zf^ecQ3dNJohW6@TL0
+R2
+I0TlFaTePOgk:lZcfnKNhm2
+R3
+R0
+R4
+R5
+R6
+!i122 0
+L0 32 6259
+R7
+r1
+!s85 0
+31
+R8
+R9
+R10
+!i113 1
+R11
+R12
+R13
+vtb
+R1
+!i10b 1
+!s100 DEC`KeA[UF]?bZz67[M`>0
+R2
+I@A=ACX12M5IkI?lh@GMJ[0
+R3
+R0
+w1792333941
+8/home/amlan/eYRC_26-27_Logic-Quest/Task_2/t2a_spi/.test/tb.v
+F/home/amlan/eYRC_26-27_Logic-Quest/Task_2/t2a_spi/.test/tb.v
+!i122 1
+L0 5 147
+R7
+r1
+!s85 0
+31
+R8
+!s107 /home/amlan/eYRC_26-27_Logic-Quest/Task_2/t2a_spi/.test/tb.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+/home/amlan/eYRC_26-27_Logic-Quest/Task_2/t2a_spi/.test|/home/amlan/eYRC_26-27_Logic-Quest/Task_2/t2a_spi/.test/tb.v|
+!i113 1
+R11
+!s92 -vlog01compat -work work +incdir+/home/amlan/eYRC_26-27_Logic-Quest/Task_2/t2a_spi/.test
+R13
