@@ -9,38 +9,48 @@
 # Copying /opt/intelFPGA_lite/20.1/modelsim_ase/linuxaloem/../modelsim.ini to modelsim.ini
 # Modifying modelsim.ini
 # 
-# vlog -vlog01compat -work work +incdir+/home/amlan/eYRC_26-27_Logic-Quest/Task_2/t2a_spi/code {/home/amlan/eYRC_26-27_Logic-Quest/Task_2/t2a_spi/code/t2a_spi.v}
+# vlog -vlog01compat -work work +incdir+/home/amlan/lq_2633_task2a/t2a_spi/code {/home/amlan/lq_2633_task2a/t2a_spi/code/t2a_spi.v}
 # Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
-# Start time: 15:19:11 on Dec 07,2026
-# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/amlan/eYRC_26-27_Logic-Quest/Task_2/t2a_spi/code" /home/amlan/eYRC_26-27_Logic-Quest/Task_2/t2a_spi/code/t2a_spi.v 
+# Start time: 09:00:46 on Dec 27,2026
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/amlan/lq_2633_task2a/t2a_spi/code" /home/amlan/lq_2633_task2a/t2a_spi/code/t2a_spi.v 
 # -- Compiling module t2a_spi
 # 
 # Top level modules:
 # 	t2a_spi
-# End time: 15:19:11 on Dec 07,2026, Elapsed time: 0:00:00
+# End time: 09:00:46 on Dec 27,2026, Elapsed time: 0:00:00
 # Errors: 0, Warnings: 0
 # 
-# vlog -vlog01compat -work work +incdir+/home/amlan/eYRC_26-27_Logic-Quest/Task_2/t2a_spi/.test {/home/amlan/eYRC_26-27_Logic-Quest/Task_2/t2a_spi/.test/tb.v}
+# vlog -vlog01compat -work work +incdir+/home/amlan/lq_2633_task2a/t2a_spi/.test {/home/amlan/lq_2633_task2a/t2a_spi/.test/tb.v}
 # Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
-# Start time: 15:19:11 on Dec 07,2026
-# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/amlan/eYRC_26-27_Logic-Quest/Task_2/t2a_spi/.test" /home/amlan/eYRC_26-27_Logic-Quest/Task_2/t2a_spi/.test/tb.v 
+# Start time: 09:00:46 on Dec 27,2026
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/amlan/lq_2633_task2a/t2a_spi/.test" /home/amlan/lq_2633_task2a/t2a_spi/.test/tb.v 
 # -- Compiling module tb
 # 
 # Top level modules:
 # 	tb
-# End time: 15:19:11 on Dec 07,2026, Elapsed time: 0:00:00
+# End time: 09:00:46 on Dec 27,2026, Elapsed time: 0:00:00
 # Errors: 0, Warnings: 0
 # 
 # vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneive_ver -L rtl_work -L work -voptargs="+acc"  tb
 # vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneive_ver -L rtl_work -L work -voptargs=""+acc"" tb 
-# Start time: 15:19:11 on Dec 07,2026
+# Start time: 09:00:46 on Dec 27,2026
 # Loading work.tb
 # Loading work.t2a_spi
 # 
 # add wave *
+# Unable to lock WLF file "vsim.wlf". Retrying 1 times, errno 11
+# Unable to lock WLF file "vsim.wlf". Retrying 2 times, errno 11
+# Unable to lock WLF file "vsim.wlf". Retrying 3 times, errno 11
+# Cannot lock WLF file: "vsim.wlf"
+#           errno 11: Resource temporarily unavailable.
+# ** Warning: (vsim-WLF-5000) WLF file currently in use: vsim.wlf
+#           File in use by: amlan  Hostname: amlan-HP-Laptop-14-gr1xxx  ProcessID: 36260
+#           Attempting to use alternate WLF file "./wlftmTkucx".
+# ** Warning: (vsim-WLF-5001) Could not open WLF file: vsim.wlf
+#           Using alternate file: ./wlftmTkucx
 # view structure
 # .main_pane.structure.interior.cs.body.struct
 # view signals
 # .main_pane.objects.interior.cs.body.tree
 # run 12 us
-# No errors encountered, congratulations!
+# Error(s) encountered, please check your design!

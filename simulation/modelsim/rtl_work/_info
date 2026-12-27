@@ -8,42 +8,42 @@ z2
 !i10e 25
 !i10f 100
 cModel Technology
-Z0 d/home/amlan/eYRC_26-27_Logic-Quest/Task_2/t2a_spi/simulation/modelsim
+Z0 d/home/amlan/lq_2633_task2a/t2a_spi/simulation/modelsim
 vt2a_spi
-Z1 !s110 1796636951
+Z1 !s110 1798342246
 !i10b 1
-!s100 1e^D1_D5:IzklLUA:0zld2
+!s100 g0zU0AQ0HDfCk:fhjfW080
 Z2 !s11b Dg1SIo80bB@j0V0VzS_@n1
-IS`POPn=B5<80g<i4Dbm7R1
+IYGlD5dWJ>5?FJGE;6QY=B3
 Z3 VDg1SIo80bB@j0V0VzS_@n1
 R0
-w1796636944
-8/home/amlan/eYRC_26-27_Logic-Quest/Task_2/t2a_spi/code/t2a_spi.v
-F/home/amlan/eYRC_26-27_Logic-Quest/Task_2/t2a_spi/code/t2a_spi.v
+w1798342241
+8/home/amlan/lq_2633_task2a/t2a_spi/code/t2a_spi.v
+F/home/amlan/lq_2633_task2a/t2a_spi/code/t2a_spi.v
 !i122 0
 L0 32 85
 Z4 OV;L;2020.1;71
 r1
 !s85 0
 31
-Z5 !s108 1796636951.000000
-!s107 /home/amlan/eYRC_26-27_Logic-Quest/Task_2/t2a_spi/code/t2a_spi.v|
-!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+/home/amlan/eYRC_26-27_Logic-Quest/Task_2/t2a_spi/code|/home/amlan/eYRC_26-27_Logic-Quest/Task_2/t2a_spi/code/t2a_spi.v|
+Z5 !s108 1798342246.000000
+!s107 /home/amlan/lq_2633_task2a/t2a_spi/code/t2a_spi.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+/home/amlan/lq_2633_task2a/t2a_spi/code|/home/amlan/lq_2633_task2a/t2a_spi/code/t2a_spi.v|
 !i113 1
 Z6 o-vlog01compat -work work
-!s92 -vlog01compat -work work +incdir+/home/amlan/eYRC_26-27_Logic-Quest/Task_2/t2a_spi/code
+!s92 -vlog01compat -work work +incdir+/home/amlan/lq_2633_task2a/t2a_spi/code
 Z7 tCvgOpt 0
 vtb
 R1
 !i10b 1
 !s100 DEC`KeA[UF]?bZz67[M`>0
 R2
-I@A=ACX12M5IkI?lh@GMJ[0
+I`zV66VS;a300PLM1n7M:[3
 R3
 R0
-w1792333941
-8/home/amlan/eYRC_26-27_Logic-Quest/Task_2/t2a_spi/.test/tb.v
-F/home/amlan/eYRC_26-27_Logic-Quest/Task_2/t2a_spi/.test/tb.v
+w1798341098
+8/home/amlan/lq_2633_task2a/t2a_spi/.test/tb.v
+F/home/amlan/lq_2633_task2a/t2a_spi/.test/tb.v
 !i122 1
 L0 5 147
 R4
@@ -51,9 +51,9 @@ r1
 !s85 0
 31
 R5
-!s107 /home/amlan/eYRC_26-27_Logic-Quest/Task_2/t2a_spi/.test/tb.v|
-!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+/home/amlan/eYRC_26-27_Logic-Quest/Task_2/t2a_spi/.test|/home/amlan/eYRC_26-27_Logic-Quest/Task_2/t2a_spi/.test/tb.v|
+!s107 /home/amlan/lq_2633_task2a/t2a_spi/.test/tb.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+/home/amlan/lq_2633_task2a/t2a_spi/.test|/home/amlan/lq_2633_task2a/t2a_spi/.test/tb.v|
 !i113 1
 R6
-!s92 -vlog01compat -work work +incdir+/home/amlan/eYRC_26-27_Logic-Quest/Task_2/t2a_spi/.test
+!s92 -vlog01compat -work work +incdir+/home/amlan/lq_2633_task2a/t2a_spi/.test
 R7
